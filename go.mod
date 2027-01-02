@@ -1,6 +1,6 @@
 module github.com/tierpod/dmarc-report-converter
 
-go 1.25.0
+go 1.27.0
 
 require (
 	github.com/emersion/go-imap v1.2.1
